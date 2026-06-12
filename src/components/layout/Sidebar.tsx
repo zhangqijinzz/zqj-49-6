@@ -4,6 +4,7 @@ import {
   LayoutDashboard,
   BookOpen,
   FileBarChart,
+  GitCompare,
   Volume2,
   Plus,
 } from 'lucide-react';
@@ -53,6 +54,12 @@ const NAV_ITEMS: NavItem[] = [
     icon: FileBarChart,
     label: '汇总导出',
     hint: '报告与数据导出',
+  },
+  {
+    to: '/compare',
+    icon: GitCompare,
+    label: '时段对比',
+    hint: '投诉前后变化对比',
   },
 ];
 

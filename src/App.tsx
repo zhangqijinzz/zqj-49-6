@@ -4,6 +4,7 @@ import Dashboard from '@/pages/Dashboard';
 import NoiseLog from '@/pages/NoiseLog';
 import RecordDetail from '@/pages/RecordDetail';
 import ExportReport from '@/pages/ExportReport';
+import CompareView from '@/pages/CompareView';
 
 const router = createBrowserRouter([
   {
@@ -30,6 +31,10 @@ const router = createBrowserRouter([
       {
         path: 'export',
         element: <ExportReport />,
+      },
+      {
+        path: 'compare',
+        element: <CompareView />,
       },
     ],
   },
